@@ -1,0 +1,54 @@
+:root {
+    --main-color: #0a8bee;
+    --bg-color: #f5f7fb;
+    --card-color: #ffffff;
+    --text-color: #263445;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: var(--bg-color);
+    padding: 40px;
+    color: var(--text-color);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.shopping-item {
+    background: var(--card-color);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    border: 1px solid #e8edf3;
+    transition: 0.3s;
+}
+
+.shopping-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(10, 139, 238, 0.12);
+}
+
+.shopping-item h2 {
+    font-size: 22px;
+    margin-bottom: 12px;
+    color: var(--main-color);
+}
+
+.shopping-item h1 {
+    font-size: 15px;
+    font-weight: normal;
+    line-height: 1.8;
+    color: #596579;
+}
